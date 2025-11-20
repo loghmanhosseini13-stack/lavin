@@ -1,0 +1,5 @@
+{
+  "name": "Lavine (لاوین)",
+  "description": "A modern interior design AI application allowing users to replace flooring, wallpaper, and fixtures using photos, or edit rooms via text prompts using Gemini.",
+  "requestFramePermissions": []
+}
